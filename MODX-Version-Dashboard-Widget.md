@@ -1,4 +1,5 @@
 # Update prepare
+0. Check for new versions, decide if allowed to automatically upgrade (e.g. update only minor versions) or only inform the administrator
 1. Logout and lock
 2. Backup
    - Excludes
